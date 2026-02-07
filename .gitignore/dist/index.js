@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const Tamagochi_1 = require("./Tamagochi");
+const Comida_1 = require("./Comida");
+const pet = new Tamagochi_1.Tamagochi("Pou");
+const opcion = new Comida_1.Comida();
+pet.comer(opcion.getPizza);
+pet.dormir();
+pet.jugar();
+pet.mostrarEstado();
